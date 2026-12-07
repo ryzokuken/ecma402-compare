@@ -1,26 +1,6 @@
 [
  {
   "base": "6b8ddbe0f794a3a46aebe4f254ba42f41d5061b5",
-  "created_at": "2026-12-05T17:29:44Z",
-  "head": "7a4a25fa68d17049ac3157b5fa782b8417cebb0a",
-  "login": "linusg",
-  "number": 1132,
-  "ref": "displaynames-locale-order",
-  "revs": [
-   {
-    "adate": "2026-12-05T17:27:30Z",
-    "author": "Linus Groh",
-    "date": "2026-12-05T17:27:30Z",
-    "hash": "7a4a25fa68d17049ac3157b5fa782b8417cebb0a",
-    "parents": "6b8ddbe0f794a3a46aebe4f254ba42f41d5061b5",
-    "subject": "Editorial: Align DisplayNames [[Locale]] assignment with other ctors"
-   }
-  ],
-  "title": "Editorial: Align DisplayNames [[Locale]] assignment with other ctors",
-  "updated_at": "2026-12-05T17:29:44Z"
- },
- {
-  "base": "6b8ddbe0f794a3a46aebe4f254ba42f41d5061b5",
   "created_at": "2026-11-27T20:45:48Z",
   "head": "f88a6c23afc5c482f53a000d9840c215c31fd465",
   "login": "ptomato",
@@ -168,9 +148,9 @@
   "updated_at": "2026-11-10T00:40:57Z"
  },
  {
-  "base": "0446577bc181f425dfc7603b78e1c9b078ef2379",
+  "base": "f834a84068f1df547cc8b4aa1a11c4e6cba229d1",
   "created_at": "2026-09-22T10:36:13Z",
-  "head": "344113e95306fe34e253e0ffd5d4bbae83c3cc4c",
+  "head": "59d6451b7b1680ff23cf11d8dd428800fc939ae8",
   "login": "linusg",
   "number": 1102,
   "ref": "options",
@@ -178,14 +158,14 @@
    {
     "adate": "2026-11-19T21:10:59Z",
     "author": "Linus Groh",
-    "date": "2026-11-19T21:24:21Z",
-    "hash": "344113e95306fe34e253e0ffd5d4bbae83c3cc4c",
-    "parents": "0446577bc181f425dfc7603b78e1c9b078ef2379",
+    "date": "2026-12-07T14:05:37Z",
+    "hash": "59d6451b7b1680ff23cf11d8dd428800fc939ae8",
+    "parents": "f834a84068f1df547cc8b4aa1a11c4e6cba229d1",
     "subject": "Editorial: Drop GetOption in favor of ECMA-262 option AOs"
    }
   ],
   "title": "Editorial: Drop GetOption in favor of ECMA-262 option AOs",
-  "updated_at": "2026-11-19T21:25:09Z"
+  "updated_at": "2026-12-07T14:06:23Z"
  },
  {
   "base": "b1c961988b9a07894b1dc3dc2b5626ea48387d61",
