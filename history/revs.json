@@ -1,5 +1,13 @@
 [
  {
+  "adate": "2026-12-07T03:14:37Z",
+  "author": "Linus Groh",
+  "date": "2026-12-06T22:14:37-05:00",
+  "hash": "f834a84068f1df547cc8b4aa1a11c4e6cba229d1",
+  "parents": "6b8ddbe0f794a3a46aebe4f254ba42f41d5061b5",
+  "subject": "Editorial: Align DisplayNames [[Locale]] assignment with other service constructors (#1132)"
+ },
+ {
   "adate": "2026-11-26T10:25:38-05:00",
   "author": "Richard Gibson",
   "date": "2026-11-26T10:25:38-05:00",
