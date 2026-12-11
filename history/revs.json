@@ -1,5 +1,13 @@
 [
  {
+  "adate": "2026-12-10T14:20:20-08:00",
+  "author": "Shane F. Carr",
+  "date": "2026-12-10T14:20:20-08:00",
+  "hash": "28869b9629a661c70f410ed644025cbb78579eaf",
+  "parents": "f834a84068f1df547cc8b4aa1a11c4e6cba229d1",
+  "subject": "Add meeting notes for ECMA-402 on December 10, 2026"
+ },
+ {
   "adate": "2026-12-07T03:14:37Z",
   "author": "Linus Groh",
   "date": "2026-12-06T22:14:37-05:00",
