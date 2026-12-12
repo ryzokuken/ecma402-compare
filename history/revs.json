@@ -1,5 +1,29 @@
 [
  {
+  "adate": "2026-12-12T00:43:46-05:00",
+  "author": "Richard Gibson",
+  "date": "2026-12-12T00:43:46-05:00",
+  "hash": "46f2d1471a4f607ec1591421b68ae8277a698211",
+  "parents": "fae0c91a2bbccafb8a5ff7998f31b38273ad36ee",
+  "subject": "Editorial: Better align with conventions (#1134)"
+ },
+ {
+  "adate": "2026-12-11T17:09:23Z",
+  "author": "Linus Groh",
+  "date": "2026-12-11T12:09:23-05:00",
+  "hash": "fae0c91a2bbccafb8a5ff7998f31b38273ad36ee",
+  "parents": "da760da9a30ba849d8ba77912758d609dcfb4940",
+  "subject": "Editorial: Drop GetOption in favor of ECMA-262 option AOs (#1102)"
+ },
+ {
+  "adate": "2026-12-11T19:01:39+02:00",
+  "author": "Eemeli Aro",
+  "date": "2026-12-11T12:01:39-05:00",
+  "hash": "da760da9a30ba849d8ba77912758d609dcfb4940",
+  "parents": "28869b9629a661c70f410ed644025cbb78579eaf",
+  "subject": "Meta: Update editors (#1133)"
+ },
+ {
   "adate": "2026-12-10T14:20:20-08:00",
   "author": "Shane F. Carr",
   "date": "2026-12-10T14:20:20-08:00",
