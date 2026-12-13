@@ -1,5 +1,53 @@
 [
  {
+  "adate": "2026-12-13T02:28:20+08:00",
+  "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+  "date": "2026-12-12T13:28:20-05:00",
+  "hash": "c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
+  "parents": "b7af212f0db6975f6f713109955dceffc2304117",
+  "subject": "Editorial: Require combined date/time range patterns for 12-hour formats (#1120)"
+ },
+ {
+  "adate": "2026-12-13T02:26:59+08:00",
+  "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+  "date": "2026-12-12T13:26:59-05:00",
+  "hash": "b7af212f0db6975f6f713109955dceffc2304117",
+  "parents": "50d5e7764a9d2197dcf74744d88a713ec284f365",
+  "subject": "Editorial: Require DisplayNames locale data for every language display and style (#1121)"
+ },
+ {
+  "adate": "2026-12-13T02:21:34+08:00",
+  "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+  "date": "2026-12-12T13:21:34-05:00",
+  "hash": "50d5e7764a9d2197dcf74744d88a713ec284f365",
+  "parents": "58272ea9c77f2a67d6eca4f9187ab81dd12226f1",
+  "subject": "Editorial: Convert DurationFormat fractional digits to number before use as a property value (#1122)"
+ },
+ {
+  "adate": "2026-12-13T02:16:55+08:00",
+  "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+  "date": "2026-12-12T13:16:55-05:00",
+  "hash": "58272ea9c77f2a67d6eca4f9187ab81dd12226f1",
+  "parents": "ad42a54a562d4c62f7bb4f7907fec7453c033a17",
+  "subject": "Editorial: Document the internal \"fractional\" [[Style]] for Duration Unit Options Records (#1123)"
+ },
+ {
+  "adate": "2026-12-12T13:07:00-05:00",
+  "author": "jugglinmike",
+  "date": "2026-12-12T13:07:00-05:00",
+  "hash": "ad42a54a562d4c62f7bb4f7907fec7453c033a17",
+  "parents": "f547ef4cffa887d4f38d2b5230ade381e480681c",
+  "subject": "Editorial: Correct description of LocaleData internal slots (#1109)"
+ },
+ {
+  "adate": "2026-12-13T02:03:59+08:00",
+  "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+  "date": "2026-12-12T13:03:59-05:00",
+  "hash": "f547ef4cffa887d4f38d2b5230ade381e480681c",
+  "parents": "46f2d1471a4f607ec1591421b68ae8277a698211",
+  "subject": "Describe unset NumberFormat unit and currency slots (#1137)"
+ },
+ {
   "adate": "2026-12-12T00:43:46-05:00",
   "author": "Richard Gibson",
   "date": "2026-12-12T00:43:46-05:00",

@@ -1,32 +1,36 @@
 [
  {
   "base": "46f2d1471a4f607ec1591421b68ae8277a698211",
-  "created_at": "2026-12-12T06:20:05Z",
-  "head": "9d70b4727eeab5c9ff3a4960d80880c28be5978c",
-  "login": "JinDX",
-  "number": 1137,
-  "ref": "editorial/numberformat-style-dependent-slots-undefined-refresh-20261122",
-  "revs": [
-   {
-    "adate": "2026-11-22T10:30:14+08:00",
-    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
-    "date": "2026-11-22T10:30:14+08:00",
-    "hash": "9d70b4727eeab5c9ff3a4960d80880c28be5978c",
-    "parents": "0446577bc181f425dfc7603b78e1c9b078ef2379",
-    "subject": "Describe unset NumberFormat unit and currency slots"
-   }
-  ],
-  "title": "Describe unset NumberFormat unit and currency slots",
-  "updated_at": "2026-12-12T06:20:05Z"
- },
- {
-  "base": "46f2d1471a4f607ec1591421b68ae8277a698211",
   "created_at": "2026-12-12T06:19:52Z",
-  "head": "3f9820d54db59ddbc42f1b1c88b501fe79837c69",
+  "head": "deac64a5eddffa5d0290ed020ba87625b718138c",
   "login": "JinDX",
   "number": 1136,
   "ref": "editorial/numberformat-rounding-digit-slots-undefined-refresh-20261122",
   "revs": [
+   {
+    "adate": "2026-12-13T09:21:47+08:00",
+    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+    "date": "2026-12-13T09:21:47+08:00",
+    "hash": "deac64a5eddffa5d0290ed020ba87625b718138c",
+    "parents": "011f3256dcf84b4175753e459259897afdf55c5c 46f2d1471a4f607ec1591421b68ae8277a698211",
+    "subject": "Merge tc39/main and retain the updated NumberFormat constructor wording"
+   },
+   {
+    "adate": "2026-12-13T09:19:59+08:00",
+    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+    "date": "2026-12-13T09:19:59+08:00",
+    "hash": "011f3256dcf84b4175753e459259897afdf55c5c",
+    "parents": "d579646c086653b796e3a7542a5cde2022c3e03c",
+    "subject": "Editorial: Store fraction and significant digit ranges in two internal slots"
+   },
+   {
+    "adate": "2026-12-13T09:19:26+08:00",
+    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+    "date": "2026-12-13T09:19:26+08:00",
+    "hash": "d579646c086653b796e3a7542a5cde2022c3e03c",
+    "parents": "3f9820d54db59ddbc42f1b1c88b501fe79837c69",
+    "subject": "Editorial: Clarify when PluralRules digit slots are undefined"
+   },
    {
     "adate": "2026-11-22T10:29:27+08:00",
     "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
@@ -36,8 +40,8 @@
     "subject": "Describe when NumberFormat rounding digit slots are unset"
    }
   ],
-  "title": "Describe when NumberFormat rounding digit slots are unset",
-  "updated_at": "2026-12-12T06:19:52Z"
+  "title": "Editorial: Use digit ranges for NumberFormat and PluralRules",
+  "updated_at": "2026-12-13T01:24:24Z"
  },
  {
   "base": "fae0c91a2bbccafb8a5ff7998f31b38273ad36ee",
@@ -80,86 +84,6 @@
   "updated_at": "2026-11-27T20:45:48Z"
  },
  {
-  "base": "60da08a2b5b09343e260618cd72c2e5937cbfeda",
-  "created_at": "2026-11-16T02:17:36Z",
-  "head": "86bcb0ead95d844c88929f787387cf4de03f1305",
-  "login": "JinDX",
-  "number": 1123,
-  "ref": "editorial/durationformat-fractional-style-record-domain",
-  "revs": [
-   {
-    "adate": "2026-11-14T09:03:43+08:00",
-    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
-    "date": "2026-11-14T09:03:43+08:00",
-    "hash": "86bcb0ead95d844c88929f787387cf4de03f1305",
-    "parents": "af194df3c8633510a6c5982e8dbdb00cb3b6105f",
-    "subject": "Editorial: Include the internal fractional duration unit style in the record type"
-   }
-  ],
-  "title": "Include the internal fractional duration unit style in the record type",
-  "updated_at": "2026-11-16T02:17:36Z"
- },
- {
-  "base": "60da08a2b5b09343e260618cd72c2e5937cbfeda",
-  "created_at": "2026-11-16T02:17:22Z",
-  "head": "378633cc14d6dd0321224cf7ce725d3a77a655f2",
-  "login": "JinDX",
-  "number": 1122,
-  "ref": "editorial/durationformat-fraction-digits-number-conversion",
-  "revs": [
-   {
-    "adate": "2026-11-14T09:06:14+08:00",
-    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
-    "date": "2026-11-14T09:06:14+08:00",
-    "hash": "378633cc14d6dd0321224cf7ce725d3a77a655f2",
-    "parents": "af194df3c8633510a6c5982e8dbdb00cb3b6105f",
-    "subject": "Editorial: Convert DurationFormat fractional digits before setting NumberFormat options"
-   }
-  ],
-  "title": "Convert DurationFormat fractional digits before setting NumberFormat options",
-  "updated_at": "2026-11-16T02:17:23Z"
- },
- {
-  "base": "60da08a2b5b09343e260618cd72c2e5937cbfeda",
-  "created_at": "2026-11-16T02:17:06Z",
-  "head": "1f5b2ff3b4e6212ccfe8b4aad0dbcceebf5f56ab",
-  "login": "JinDX",
-  "number": 1121,
-  "ref": "normative/displaynames-required-language-data-fields",
-  "revs": [
-   {
-    "adate": "2026-11-14T09:03:59+08:00",
-    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
-    "date": "2026-11-14T09:03:59+08:00",
-    "hash": "1f5b2ff3b4e6212ccfe8b4aad0dbcceebf5f56ab",
-    "parents": "af194df3c8633510a6c5982e8dbdb00cb3b6105f",
-    "subject": "Normative: Require DisplayNames locale data for every language display and style"
-   }
-  ],
-  "title": "Require DisplayNames locale data for every language display and style",
-  "updated_at": "2026-11-16T02:17:06Z"
- },
- {
-  "base": "60da08a2b5b09343e260618cd72c2e5937cbfeda",
-  "created_at": "2026-11-16T02:16:56Z",
-  "head": "1fe6f48d1c71194c24778977092acfabe2d0d626",
-  "login": "JinDX",
-  "number": 1120,
-  "ref": "normative/datetimeformat-style-range-pattern12-optional",
-  "revs": [
-   {
-    "adate": "2026-11-14T09:06:24+08:00",
-    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
-    "date": "2026-11-14T09:06:24+08:00",
-    "hash": "1fe6f48d1c71194c24778977092acfabe2d0d626",
-    "parents": "af194df3c8633510a6c5982e8dbdb00cb3b6105f",
-    "subject": "Normative: Require combined date/time range patterns for 12-hour formats"
-   }
-  ],
-  "title": "Require combined date/time range patterns for 12-hour formats",
-  "updated_at": "2026-11-16T02:16:56Z"
- },
- {
   "base": "c971fad86aa1a4c059658363a46a322526b94513",
   "created_at": "2026-11-15T02:32:42Z",
   "head": "4b6c1773a2c716b2eb9ac0072822fc6d64b34fc7",
@@ -178,34 +102,6 @@
   ],
   "title": "Normative: Select complete compact NumberFormat patterns",
   "updated_at": "2026-11-15T02:46:02Z"
- },
- {
-  "base": "3691634ebc1794f2af74cb26e59824b21090c3ad",
-  "created_at": "2026-11-05T19:47:54Z",
-  "head": "a54f07e4a87490301123a9d6e30b6842a81e4239",
-  "login": "jugglinmike",
-  "number": 1109,
-  "ref": "correct-desc-of-internal-slots",
-  "revs": [
-   {
-    "adate": "2026-11-09T19:39:00-05:00",
-    "author": "Mike Pennisi",
-    "date": "2026-11-09T19:39:00-05:00",
-    "hash": "a54f07e4a87490301123a9d6e30b6842a81e4239",
-    "parents": "f45f72dd47b796a86ca07b6d8ffe9aef4cec73b0",
-    "subject": "fixup! Editorial: correct description of internal slots"
-   },
-   {
-    "adate": "2026-11-05T14:34:48-05:00",
-    "author": "Mike Pennisi",
-    "date": "2026-11-05T14:34:48-05:00",
-    "hash": "f45f72dd47b796a86ca07b6d8ffe9aef4cec73b0",
-    "parents": "3691634ebc1794f2af74cb26e59824b21090c3ad",
-    "subject": "Editorial: correct description of internal slots"
-   }
-  ],
-  "title": "Editorial: correct description of internal slots",
-  "updated_at": "2026-11-10T00:40:57Z"
  },
  {
   "base": "b1c961988b9a07894b1dc3dc2b5626ea48387d61",
