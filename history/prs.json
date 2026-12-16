@@ -62,11 +62,19 @@
  {
   "base": "46f2d1471a4f607ec1591421b68ae8277a698211",
   "created_at": "2026-12-12T06:19:52Z",
-  "head": "deac64a5eddffa5d0290ed020ba87625b718138c",
+  "head": "859034de9c6924302183b3e79b43e0ece7052963",
   "login": "JinDX",
   "number": 1136,
   "ref": "editorial/numberformat-rounding-digit-slots-undefined-refresh-20261122",
   "revs": [
+   {
+    "adate": "2026-12-16T09:29:35+08:00",
+    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+    "date": "2026-12-16T09:29:35+08:00",
+    "hash": "859034de9c6924302183b3e79b43e0ece7052963",
+    "parents": "deac64a5eddffa5d0290ed020ba87625b718138c",
+    "subject": "Editorial: Pass digit ranges to ToRawPrecision and ToRawFixed"
+   },
    {
     "adate": "2026-12-13T09:21:47+08:00",
     "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
@@ -101,7 +109,7 @@
    }
   ],
   "title": "Editorial: Use digit ranges for NumberFormat and PluralRules",
-  "updated_at": "2026-12-13T01:24:24Z"
+  "updated_at": "2026-12-16T01:31:48Z"
  },
  {
   "base": "fae0c91a2bbccafb8a5ff7998f31b38273ad36ee",
