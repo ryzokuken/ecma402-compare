@@ -1,12 +1,40 @@
 [
  {
   "base": "c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
+  "created_at": "2026-12-17T06:41:28Z",
+  "head": "f71b74681a7eab382cdd674a11c501ee752e9bdc",
+  "login": "JinDX",
+  "number": 1141,
+  "ref": "editorial/duration-negative-zero-20261215",
+  "revs": [
+   {
+    "adate": "2026-12-15T20:15:41+08:00",
+    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+    "date": "2026-12-15T20:15:41+08:00",
+    "hash": "f71b74681a7eab382cdd674a11c501ee752e9bdc",
+    "parents": "c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
+    "subject": "Editorial: Allow negative zero in numeric hour and minute inputs"
+   }
+  ],
+  "title": "Editorial: Allow negative zero in numeric hour and minute inputs",
+  "updated_at": "2026-12-17T06:41:28Z"
+ },
+ {
+  "base": "c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
   "created_at": "2026-12-14T07:03:39Z",
-  "head": "967fedd35dca884f92a64a51b9e34e3705e7a559",
+  "head": "93f4a4038a5fc3c25c5b07fc207557b68e8eaac4",
   "login": "JinDX",
   "number": 1140,
   "ref": "normative/relativetimeformat-number-magnitude-refresh-20261122",
   "revs": [
+   {
+    "adate": "2026-12-17T17:39:42+08:00",
+    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+    "date": "2026-12-17T17:39:42+08:00",
+    "hash": "93f4a4038a5fc3c25c5b07fc207557b68e8eaac4",
+    "parents": "967fedd35dca884f92a64a51b9e34e3705e7a559 c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
+    "subject": "Merge tc39/ecma402's main into normative/relativetimeformat-number-magnitude-refresh-20261122"
+   },
    {
     "adate": "2026-11-22T10:29:59+08:00",
     "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
@@ -17,16 +45,24 @@
    }
   ],
   "title": "Format relative-time magnitudes without a minus sign",
-  "updated_at": "2026-12-14T07:03:39Z"
+  "updated_at": "2026-12-17T09:39:49Z"
  },
  {
   "base": "c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
   "created_at": "2026-12-14T07:03:25Z",
-  "head": "20ecffed030bb5edf7fcbf2b11c7c57c7db1f94d",
+  "head": "a66e300f92d9d8588aa90cd33354a32fa1d2cd88",
   "login": "JinDX",
   "number": 1139,
   "ref": "editorial/pluralrules-digit-precedence-description-refresh-20261122",
   "revs": [
+   {
+    "adate": "2026-12-17T17:39:28+08:00",
+    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+    "date": "2026-12-17T17:39:28+08:00",
+    "hash": "a66e300f92d9d8588aa90cd33354a32fa1d2cd88",
+    "parents": "20ecffed030bb5edf7fcbf2b11c7c57c7db1f94d c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
+    "subject": "Merge tc39/ecma402's main into editorial/pluralrules-digit-precedence-description-refresh-20261122"
+   },
    {
     "adate": "2026-11-22T10:30:04+08:00",
     "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
@@ -37,16 +73,24 @@
    }
   ],
   "title": "Describe how PluralRules combines significant and fraction digit settings",
-  "updated_at": "2026-12-14T07:03:25Z"
+  "updated_at": "2026-12-17T09:39:34Z"
  },
  {
   "base": "c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
   "created_at": "2026-12-14T07:03:05Z",
-  "head": "65733997e2637a9a87fe84ad205198cd7ff5b3bb",
+  "head": "2cc2a153644eb77ad26ac8d3755f596ea87e3828",
   "login": "JinDX",
   "number": 1138,
   "ref": "editorial/pluralrules-compact-display-undefined-type-refresh-20261122",
   "revs": [
+   {
+    "adate": "2026-12-17T17:39:18+08:00",
+    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+    "date": "2026-12-17T17:39:18+08:00",
+    "hash": "2cc2a153644eb77ad26ac8d3755f596ea87e3828",
+    "parents": "65733997e2637a9a87fe84ad205198cd7ff5b3bb c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
+    "subject": "Merge tc39/ecma402's main into editorial/pluralrules-compact-display-undefined-type-refresh-20261122"
+   },
    {
     "adate": "2026-11-22T10:31:55+08:00",
     "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
@@ -57,16 +101,24 @@
    }
   ],
   "title": "Allow undefined compact display in plural rule signatures",
-  "updated_at": "2026-12-14T07:03:05Z"
+  "updated_at": "2026-12-17T09:39:28Z"
  },
  {
-  "base": "46f2d1471a4f607ec1591421b68ae8277a698211",
+  "base": "c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
   "created_at": "2026-12-12T06:19:52Z",
-  "head": "1a2d97f5b569c7d4071189bb4f444916965aab24",
+  "head": "86a02dc8688ffea4b29efb3abce2d2f7a7f602fa",
   "login": "JinDX",
   "number": 1136,
   "ref": "editorial/numberformat-rounding-digit-slots-undefined-refresh-20261122",
   "revs": [
+   {
+    "adate": "2026-12-17T17:38:46+08:00",
+    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+    "date": "2026-12-17T17:38:46+08:00",
+    "hash": "86a02dc8688ffea4b29efb3abce2d2f7a7f602fa",
+    "parents": "1a2d97f5b569c7d4071189bb4f444916965aab24 c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
+    "subject": "Merge tc39/ecma402's main into editorial/numberformat-rounding-digit-slots-undefined-refresh-20261122"
+   },
    {
     "adate": "2026-12-17T09:13:38+08:00",
     "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
@@ -117,7 +169,7 @@
    }
   ],
   "title": "Editorial: Use digit bounds for NumberFormat and PluralRules",
-  "updated_at": "2026-12-17T01:25:53Z"
+  "updated_at": "2026-12-17T09:38:52Z"
  },
  {
   "base": "fae0c91a2bbccafb8a5ff7998f31b38273ad36ee",
