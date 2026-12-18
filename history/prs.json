@@ -1,6 +1,46 @@
 [
  {
   "base": "c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
+  "created_at": "2026-12-18T07:07:01Z",
+  "head": "8da81e76e485be25aeb689facc21b5542e311cd0",
+  "login": "JinDX",
+  "number": 1143,
+  "ref": "fix-intl-locale-note-typos-20261218",
+  "revs": [
+   {
+    "adate": "2026-12-18T13:36:50+08:00",
+    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+    "date": "2026-12-18T13:36:50+08:00",
+    "hash": "8da81e76e485be25aeb689facc21b5542e311cd0",
+    "parents": "c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
+    "subject": "Editorial: Fix two typos in locale notes"
+   }
+  ],
+  "title": "Editorial: Fix two typos in locale notes",
+  "updated_at": "2026-12-18T07:07:01Z"
+ },
+ {
+  "base": "c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
+  "created_at": "2026-12-18T07:06:26Z",
+  "head": "6a1188d0e3d276e8bc2500bd24f3d889bc5829ec",
+  "login": "JinDX",
+  "number": 1142,
+  "ref": "fix-intl-prototype-names-20261218",
+  "revs": [
+   {
+    "adate": "2026-12-18T13:36:07+08:00",
+    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+    "date": "2026-12-18T13:36:07+08:00",
+    "hash": "6a1188d0e3d276e8bc2500bd24f3d889bc5829ec",
+    "parents": "c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
+    "subject": "Editorial: Correct the DurationFormat and Segment Iterator prototype names"
+   }
+  ],
+  "title": "Editorial: Correct the DurationFormat and Segment Iterator prototype names",
+  "updated_at": "2026-12-18T07:06:26Z"
+ },
+ {
+  "base": "c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
   "created_at": "2026-12-17T06:41:28Z",
   "head": "f71b74681a7eab382cdd674a11c501ee752e9bdc",
   "login": "JinDX",
