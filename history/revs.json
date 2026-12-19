@@ -1,5 +1,21 @@
 [
  {
+  "adate": "2026-12-19T09:50:05+08:00",
+  "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+  "date": "2026-12-18T20:50:05-05:00",
+  "hash": "1c87d0e04a6178e64cd444705c3781f704f433ba",
+  "parents": "be4dec807e902c0b608a9e864473d90caa958eda",
+  "subject": "Editorial: Correct the DurationFormat and Segment Iterator prototype names (#1142)"
+ },
+ {
+  "adate": "2026-12-19T09:47:55+08:00",
+  "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+  "date": "2026-12-18T20:47:55-05:00",
+  "hash": "be4dec807e902c0b608a9e864473d90caa958eda",
+  "parents": "c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
+  "subject": "Editorial: Fix two typos in locale notes (#1143)"
+ },
+ {
   "adate": "2026-12-13T02:28:20+08:00",
   "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
   "date": "2026-12-12T13:28:20-05:00",
