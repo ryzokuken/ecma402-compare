@@ -1,5 +1,13 @@
 [
  {
+  "adate": "2026-12-21T13:47:34-07:00",
+  "author": "Philip Chimento",
+  "date": "2026-12-21T15:47:34-05:00",
+  "hash": "00c9011e6e4ef6866652d57c319e65c7029d2145",
+  "parents": "1c87d0e04a6178e64cd444705c3781f704f433ba",
+  "subject": "Editorial: Adapt to SDO definition of ParseTimeZoneOffsetString (#1130)"
+ },
+ {
   "adate": "2026-12-19T09:50:05+08:00",
   "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
   "date": "2026-12-18T20:50:05-05:00",
