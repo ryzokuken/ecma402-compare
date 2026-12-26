@@ -1,5 +1,13 @@
 [
  {
+  "adate": "2026-12-27T00:57:23+08:00",
+  "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+  "date": "2026-12-26T11:57:23-05:00",
+  "hash": "a1eccf63472c78a76d0514bce639d46696f1ace8",
+  "parents": "9d1d7506fdd8524789328c711c46b94e72b2d873",
+  "subject": "Editorial: Describe the unset [[LanguageDisplay]] slot on Intl.DisplayNames instances (#1145)"
+ },
+ {
   "adate": "2026-12-23T23:05:26+08:00",
   "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
   "date": "2026-12-23T10:05:26-05:00",
