@@ -1,63 +1,43 @@
 [
  {
-  "base": "c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
-  "created_at": "2026-12-18T07:07:01Z",
-  "head": "8da81e76e485be25aeb689facc21b5542e311cd0",
+  "base": "9d1d7506fdd8524789328c711c46b94e72b2d873",
+  "created_at": "2026-12-26T08:03:34Z",
+  "head": "d59751ba6c8bd7f1a887c27bf9c8cc7ac2861c50",
   "login": "JinDX",
-  "number": 1143,
-  "ref": "fix-intl-locale-note-typos-20261218",
+  "number": 1145,
+  "ref": "fix/ecma402-displaynames-unset-language-display",
   "revs": [
    {
-    "adate": "2026-12-18T13:36:50+08:00",
+    "adate": "2026-12-26T09:45:54+08:00",
     "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
-    "date": "2026-12-18T13:36:50+08:00",
-    "hash": "8da81e76e485be25aeb689facc21b5542e311cd0",
-    "parents": "c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
-    "subject": "Editorial: Fix two typos in locale notes"
+    "date": "2026-12-26T09:45:54+08:00",
+    "hash": "d59751ba6c8bd7f1a887c27bf9c8cc7ac2861c50",
+    "parents": "9d1d7506fdd8524789328c711c46b94e72b2d873",
+    "subject": "Editorial: Describe the unset [[LanguageDisplay]] slot on Intl.DisplayNames instances"
    }
   ],
-  "title": "Editorial: Fix two typos in locale notes",
-  "updated_at": "2026-12-18T07:07:01Z"
+  "title": "Editorial: Describe the unset [[LanguageDisplay]] slot on Intl.DisplayNames instances",
+  "updated_at": "2026-12-26T08:31:31Z"
  },
  {
-  "base": "c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
-  "created_at": "2026-12-18T07:06:26Z",
-  "head": "6a1188d0e3d276e8bc2500bd24f3d889bc5829ec",
+  "base": "9d1d7506fdd8524789328c711c46b94e72b2d873",
+  "created_at": "2026-12-26T08:03:28Z",
+  "head": "7a4b5c8ef73e595b32085c8947a6dc344b3cf48e",
   "login": "JinDX",
-  "number": 1142,
-  "ref": "fix-intl-prototype-names-20261218",
+  "number": 1144,
+  "ref": "fix/ecma402-datetimeformat-component-field",
   "revs": [
    {
-    "adate": "2026-12-18T13:36:07+08:00",
+    "adate": "2026-12-26T09:45:19+08:00",
     "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
-    "date": "2026-12-18T13:36:07+08:00",
-    "hash": "6a1188d0e3d276e8bc2500bd24f3d889bc5829ec",
-    "parents": "c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
-    "subject": "Editorial: Correct the DurationFormat and Segment Iterator prototype names"
+    "date": "2026-12-26T09:45:19+08:00",
+    "hash": "7a4b5c8ef73e595b32085c8947a6dc344b3cf48e",
+    "parents": "9d1d7506fdd8524789328c711c46b94e72b2d873",
+    "subject": "Editorial: Use the Field Name column in FormatDateTimePattern"
    }
   ],
-  "title": "Editorial: Correct the DurationFormat and Segment Iterator prototype names",
-  "updated_at": "2026-12-18T07:06:26Z"
- },
- {
-  "base": "c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
-  "created_at": "2026-12-17T06:41:28Z",
-  "head": "f71b74681a7eab382cdd674a11c501ee752e9bdc",
-  "login": "JinDX",
-  "number": 1141,
-  "ref": "editorial/duration-negative-zero-20261215",
-  "revs": [
-   {
-    "adate": "2026-12-15T20:15:41+08:00",
-    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
-    "date": "2026-12-15T20:15:41+08:00",
-    "hash": "f71b74681a7eab382cdd674a11c501ee752e9bdc",
-    "parents": "c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
-    "subject": "Editorial: Allow negative zero in numeric hour and minute inputs"
-   }
-  ],
-  "title": "Editorial: Allow negative zero in numeric hour and minute inputs",
-  "updated_at": "2026-12-17T06:41:28Z"
+  "title": "Editorial: Use the Field Name column in FormatDateTimePattern",
+  "updated_at": "2026-12-26T08:30:17Z"
  },
  {
   "base": "c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
@@ -86,34 +66,6 @@
   ],
   "title": "Format relative-time magnitudes without a minus sign",
   "updated_at": "2026-12-17T09:39:49Z"
- },
- {
-  "base": "c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
-  "created_at": "2026-12-14T07:03:25Z",
-  "head": "a66e300f92d9d8588aa90cd33354a32fa1d2cd88",
-  "login": "JinDX",
-  "number": 1139,
-  "ref": "editorial/pluralrules-digit-precedence-description-refresh-20261122",
-  "revs": [
-   {
-    "adate": "2026-12-17T17:39:28+08:00",
-    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
-    "date": "2026-12-17T17:39:28+08:00",
-    "hash": "a66e300f92d9d8588aa90cd33354a32fa1d2cd88",
-    "parents": "20ecffed030bb5edf7fcbf2b11c7c57c7db1f94d c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
-    "subject": "Merge tc39/ecma402's main into editorial/pluralrules-digit-precedence-description-refresh-20261122"
-   },
-   {
-    "adate": "2026-11-22T10:30:04+08:00",
-    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
-    "date": "2026-11-22T10:30:04+08:00",
-    "hash": "20ecffed030bb5edf7fcbf2b11c7c57c7db1f94d",
-    "parents": "0446577bc181f425dfc7603b78e1c9b078ef2379",
-    "subject": "Describe how PluralRules combines significant and fraction digit settings"
-   }
-  ],
-  "title": "Describe how PluralRules combines significant and fraction digit settings",
-  "updated_at": "2026-12-17T09:39:34Z"
  },
  {
   "base": "c8063792b86cbf551cfa1752efdad5fa3d68e6b9",
@@ -230,26 +182,6 @@
   ],
   "title": "Normative: Make ResolveLocale return normalized requested locale",
   "updated_at": "2026-12-12T01:53:12Z"
- },
- {
-  "base": "6b8ddbe0f794a3a46aebe4f254ba42f41d5061b5",
-  "created_at": "2026-11-27T20:45:48Z",
-  "head": "f88a6c23afc5c482f53a000d9840c215c31fd465",
-  "login": "ptomato",
-  "number": 1130,
-  "ref": "ecma262-4107-parsetimezoneoffsetstring-sdo",
-  "revs": [
-   {
-    "adate": "2026-11-27T21:45:21+01:00",
-    "author": "Philip Chimento",
-    "date": "2026-11-27T21:45:21+01:00",
-    "hash": "f88a6c23afc5c482f53a000d9840c215c31fd465",
-    "parents": "6b8ddbe0f794a3a46aebe4f254ba42f41d5061b5",
-    "subject": "Editorial: Adapt to SDO definition of ParseTimeZoneOffsetString"
-   }
-  ],
-  "title": "Editorial: Adapt to SDO definition of ParseTimeZoneOffsetString",
-  "updated_at": "2026-11-27T20:45:48Z"
  },
  {
   "base": "c971fad86aa1a4c059658363a46a322526b94513",
