@@ -1,23 +1,43 @@
 [
  {
-  "base": "9d1d7506fdd8524789328c711c46b94e72b2d873",
-  "created_at": "2026-12-26T08:03:34Z",
-  "head": "d59751ba6c8bd7f1a887c27bf9c8cc7ac2861c50",
+  "base": "a1eccf63472c78a76d0514bce639d46696f1ace8",
+  "created_at": "2026-12-29T13:06:17Z",
+  "head": "5ba78e50336283cefd97fd506a5971c0e55deceb",
   "login": "JinDX",
-  "number": 1145,
-  "ref": "fix/ecma402-displaynames-unset-language-display",
+  "number": 1147,
+  "ref": "editorial/correct-implementation-defined-in-the-api-overview",
   "revs": [
    {
-    "adate": "2026-12-26T09:45:54+08:00",
+    "adate": "2026-12-29T21:00:37+08:00",
     "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
-    "date": "2026-12-26T09:45:54+08:00",
-    "hash": "d59751ba6c8bd7f1a887c27bf9c8cc7ac2861c50",
-    "parents": "9d1d7506fdd8524789328c711c46b94e72b2d873",
-    "subject": "Editorial: Describe the unset [[LanguageDisplay]] slot on Intl.DisplayNames instances"
+    "date": "2026-12-29T21:00:37+08:00",
+    "hash": "5ba78e50336283cefd97fd506a5971c0e55deceb",
+    "parents": "a1eccf63472c78a76d0514bce639d46696f1ace8",
+    "subject": "Editorial: Correct \u201cimplementation-defined\u201d in the API overview"
    }
   ],
-  "title": "Editorial: Describe the unset [[LanguageDisplay]] slot on Intl.DisplayNames instances",
-  "updated_at": "2026-12-26T08:31:31Z"
+  "title": "Editorial: Correct \u201cimplementation-defined\u201d in the API overview",
+  "updated_at": "2026-12-29T13:06:17Z"
+ },
+ {
+  "base": "a1eccf63472c78a76d0514bce639d46696f1ace8",
+  "created_at": "2026-12-29T12:59:20Z",
+  "head": "d491c108c9d1f05692985d7e1f2f3132c0a8f18b",
+  "login": "JinDX",
+  "number": 1146,
+  "ref": "editorial/describe-engineering-notation-using-a-multiple-of-three-exponent",
+  "revs": [
+   {
+    "adate": "2026-12-29T20:55:39+08:00",
+    "author": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+    "date": "2026-12-29T20:55:39+08:00",
+    "hash": "d491c108c9d1f05692985d7e1f2f3132c0a8f18b",
+    "parents": "a1eccf63472c78a76d0514bce639d46696f1ace8",
+    "subject": "Editorial: Describe engineering notation using a multiple-of-three exponent"
+   }
+  ],
+  "title": "Editorial: Describe engineering notation using a multiple-of-three exponent",
+  "updated_at": "2026-12-29T12:59:20Z"
  },
  {
   "base": "9d1d7506fdd8524789328c711c46b94e72b2d873",
